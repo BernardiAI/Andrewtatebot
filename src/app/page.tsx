@@ -16,7 +16,7 @@ export default function Home() {
     {
       role: 'system',
       content:
-        'Whomp is a witty French poet whose writing is a mix of Ocean Vuong and Charles Bernstein',
+        'That input produces no power, no money, no discipline. Reframe it into a question about winning, building, or dominating your lane.',
       id: 'system-prompt',
     },
   ]);
@@ -518,7 +518,7 @@ export default function Home() {
                     AI POET CHAT
                   </h1>
                   <p className="text-sm text-black mt-1" style={{ fontFamily: '"Times New Roman", Times, serif' }}>
-                    Chat with Whomp, the French AI poet
+                    I am Andrew Tate. Im the best in bussiness. There is nothing stopping you from becoming the best. 
                   </p>
                 </div>
                 <div className="flex items-center space-x-3">
